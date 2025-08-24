@@ -97,7 +97,7 @@ Este projeto está licenciado sob a Licença MIT.
 | 3. Remover itens de uma lista           | Funções remover_paciente() e cancelar_consulta(), que implementam o conceito de "soft delete" alterando o status do item. |
 | 4. Marcar itens como concluídos         | A função marcar_consulta_realizada() altera o status para 'realizada'. A função remover_paciente() também cumpre um papel análogo ao "inativar" um registro. |
 | 5. Utilização de loops (for e/ou while) | while: Usado em main.py para manter os menus (main, menu_pacientes, menu_consultas e submenus) em execução contínua.<br>for: Usado nos módulos gerenciador_ para iterar sobre as listas de pacientes e consultas. |
-| 6. Menu de opções para chamar funções   | Implementado no arquivo main.py, que centraliza a interação com o usuário e chama as funções dos outros módulos com base na escolha. | 
+| 6. Menu de opções para chamar funções   | Implementado no arquivo main.py, que centraliza a interação com o usuário e chama as funções dos outros módulos com base na escolha. |
 | 7. Menu de opções usando loops          | As funções de menu em main.py (menu_pacientes, menu_consultas, etc.) são todas construídas dentro de um loop while True, permitindo múltiplas ações sem reiniciar o programa. | 
 | 8. Funções com argumentos e keywords    | Argumentos posicionais: _encontrar_paciente_por_id(id_paciente).<br>Keyword arguments: listar_pacientes(incluir_inativos=False) e listar_consultas(filtro_status=None), permitindo chamadas mais flexíveis. |
 | 9. Uso de listas para armazenar dados   | As listas pacientes = [] e consultas = [] são as estruturas de dados centrais, declaradas no início dos seus respectivos módulos gerenciadores. |
